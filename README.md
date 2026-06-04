@@ -86,6 +86,30 @@ npm start
 - Advanced analytics dashboard
 
 ---
+---
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Toilet Monitoring
+![Toilets](screenshots/toilets.png)
+
+### Cleaning Records
+![Cleaning](screenshots/cleaning_records.png)
+
+### Staff Management
+![Staff](screenshots/staff.png)
+
+### Alerts
+![Alerts](screenshots/alerts.png)
+
+### Sensor Monitoring
+![Sensors](screenshots/sensors.png)
+
+### Location Management
+![Location](screenshots/location.png)
 
 ## 👩‍💻 Author
 
